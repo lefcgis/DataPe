@@ -1,0 +1,314 @@
+sigla;entidad;titulo;url
+CEPLAN;Centro Nacional De Planeamiento Estratégico;geoceplan;https://geo.ceplan.gob.pe/geoserver/geoceplan/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguadrenada2022;https://gis.chavimochic.gob.pe/geoserver/calidadaguadrenada2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguadrenada2023;https://gis.chavimochic.gob.pe/geoserver/calidadaguadrenada2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguadrenada2024;https://gis.chavimochic.gob.pe/geoserver/calidadaguadrenada2024/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguasuperficial2022;https://gis.chavimochic.gob.pe/geoserver/calidadaguasuperficial2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguasuperficial2023;https://gis.chavimochic.gob.pe/geoserver/calidadaguasuperficial2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;calidadaguasuperficial2024;https://gis.chavimochic.gob.pe/geoserver/calidadaguasuperficial2024/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientoce2022;https://gis.chavimochic.gob.pe/geoserver/comportamientoce2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientoce2023;https://gis.chavimochic.gob.pe/geoserver/comportamientoce2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientoce2024;https://gis.chavimochic.gob.pe/geoserver/comportamientoce2024/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientonf2022;https://gis.chavimochic.gob.pe/geoserver/comportamientonf2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientonf2023;https://gis.chavimochic.gob.pe/geoserver/comportamientonf2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;comportamientonf2024;https://gis.chavimochic.gob.pe/geoserver/comportamientonf2024/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozos2022;https://gis.chavimochic.gob.pe/geoserver/redpozos2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozos2023;https://gis.chavimochic.gob.pe/geoserver/redpozos2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozos2024;https://gis.chavimochic.gob.pe/geoserver/redpozos2024/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozoscasub2022;https://gis.chavimochic.gob.pe/geoserver/redpozoscasub2022/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozoscasub2023;https://gis.chavimochic.gob.pe/geoserver/redpozoscasub2023/ows
+CHAVIMOCHIC;Proyecto Especial Chavimochic;redpozoscasub2024;https://gis.chavimochic.gob.pe/geoserver/redpozoscasub2024/ows
+CULTURA;Ministerio De Cultura;interoperabilidad;https://geoservicios.cultura.gob.pe/geoserver/interoperabilidad/ows
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 001 densidad cultivos coca 2018;https://siscod.devida.gob.pe/server/services/mapa01/devida_001_densidad_cultivos_coca_2018/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 002 densidad cultivos coca 2019;https://siscod.devida.gob.pe/server/services/mapa01/devida_002_densidad_cultivos_coca_2019/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 003 densidad cultivos coca 2020;https://siscod.devida.gob.pe/server/services/mapa01/devida_003_densidad_cultivos_coca_2020/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 004 densidad cultivos coca 2021;https://siscod.devida.gob.pe/server/services/mapa01/devida_004_densidad_cultivos_coca_2021/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 005 densidad cultivos coca 2022;https://siscod.devida.gob.pe/server/services/mapa01/devida_005_densidad_cultivos_coca_2022/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 006 densidad cultivos coca 2023;https://siscod.devida.gob.pe/server/services/mapa01/devida_006_densidad_cultivos_coca_2023/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 007 densidad cultivos coca 2024;https://siscod.devida.gob.pe/server/services/mapa01/devida_007_densidad_cultivos_coca_2024/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 008 Zonas monitoreo cultivos hoja coca;https://siscod.devida.gob.pe/server/services/mapa01/devida_008_Zonas_monitoreo_cultivos_hoja_coca/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 009 zonas estrategicas intervencion ZEI;https://siscod.devida.gob.pe/server/services/mapa01/devida_009_zonas_estrategicas_intervencion_ZEI/MapServer/WMSServer
+DEVIDA;Comisión Nacional Para El Desarrollo Y Vida Sin Drogas;devida 010 densidad cultivos coca 2025;https://siscod.devida.gob.pe/server/services/mapa01/devida_010_densidad_cultivos_coca_2025/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;MapServer (area politicos administrativo);https://ider.regionucayali.gob.pe/geoservicios/services/dgt/area_politicos_administrativo/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;MapServer (ccpp categorizados);https://ider.regionucayali.gob.pe/geoservicios/services/dgt/ccpp_categorizados/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;MapServer (hidrografia);https://ider.regionucayali.gob.pe/geoservicios/services/dgt/hidrografia/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;MapServer (transportes);https://ider.regionucayali.gob.pe/geoservicios/services/dgt/transportes/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;MapServer (Peru GRU 1101);https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_1101/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Limites politicos administrativo;https://ider.regionucayali.gob.pe/geoservicios/services/dgt/Limites_politicos_administrativo/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Peru GRU 06;https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_06/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Peru GRU 0802;https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_0802/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Peru GRU 0803;https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_0803/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Peru GRU 0903;https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_0903/MapServer/WMSServer
+GORE UCAYALI;Gobierno Regional Del Departamento De Ucayali;Peru GRU 1201;https://ider.regionucayali.gob.pe/geoservicios/services/servicios_ogc/Peru_GRU_1201/MapServer/WMSServer
+ICL;Instituto Catastral De Lima;Servicio de Mapas WEB del Instituto Catastral de Lima (IDEP);https://ide.icl.gob.pe:8443/geoserver/IDEP/ows
+ICL;Instituto Catastral De Lima;CICLOVIA 17 11 2022 V3;https://sit.icl.gob.pe/arcgis/services/AGOL_Servicios/CICLOVIA_17_11_2022_V3/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CARTOGRAFIA BINACIONAL);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CARTOGRAFIA_BINACIONAL/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CARTOGRAFIA DISPONIBLE);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CARTOGRAFIA_DISPONIBLE/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CENTROS POBLADOS);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CENTROS POBLADOS DISPERSOS);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS_DISPERSOS/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CUADRO DE EMPALMES);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CUADRO_DE_EMPALMES/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (LÍMITES);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/L%C3%8DMITES/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (PERÚ 500K);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/PER%C3%9A_500K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (PERU);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/PERU/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (PERU 100K);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/PERU_100K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (PROYECCIONES 25K);https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/PROYECCIONES_25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (IMAGEN DRONE);https://www.idep.gob.pe/geoportal/services/IMAGENES/IMAGEN_DRONE/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO AREQUIPA);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_AREQUIPA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO CAÑETE);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_CA%C3%91ETE/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO CARAL);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_CARAL/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO CARHUAZ);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_CARHUAZ/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO HUANCAYO);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_HUANCAYO/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO HUARAZ);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_HUARAZ/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO ICA);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_ICA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO ILO);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_ILO/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO NASCA);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_NASCA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO PUENTE PIEDRA);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_PUENTE_PIEDRA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO PUNO);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_PUNO/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO TINGO MARÍA);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_TINGO_MAR%C3%8DA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO TRUJILLO);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_TRUJILLO/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (ORTOFOTO TUMBES);https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_TUMBES/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CARTOGRAFIA FRONTERA);https://www.idep.gob.pe/geoportal/services/MAPA_BASE/CARTOGRAFIA_FRONTERA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (CULTURAL HUANCAV25K);https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/CULTURAL_HUANCAV25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (FISIOGRAFIA HUANCAV25K);https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/FISIOGRAFIA_HUANCAV25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (HIDROGRAFIA HUANCAV25K);https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/HIDROGRAFIA_HUANCAV25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (INDUSTRIA HUANCAV25K);https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/INDUSTRIA_HUANCAV25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MapServer (TOPONIMIA 25K);https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/TOPONIMIA_25K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTOT FERRAZ;https://portalgeo.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTOT_FERRAZ/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;MI PERÚ1K;https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/MI_PER%C3%9A1K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;GDR CASMA;https://www.idep.gob.pe/geoportal/services/IMAGENES/GDR_CASMA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTO ANTARTICO;https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_ANTARTICO/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTO LURÍN;https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_LUR%C3%8DN/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTO MACHU PICHU;https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_MACHU_PICHU/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTO SAN CLEMENTE;https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_SAN_CLEMENTE/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;ORTOFOTO TACNA;https://www.idep.gob.pe/geoportal/services/IMAGENES/ORTOFOTO_TACNA/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;PERÚ POLÍTICO 1M;https://www.idep.gob.pe/geoportal/services/MAPA_BASE/PER%C3%9A_POL%C3%8DTICO_1M/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;PERÚ POLÍTICO 2M;https://www.idep.gob.pe/geoportal/services/MAPA_BASE/PER%C3%9A_POL%C3%8DTICO_2M/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;PERÚ RASTER 500K;https://www.idep.gob.pe/geoportal/services/MAPA_BASE/PER%C3%9A_RASTER_500K/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;PERU DEMPP;https://www.idep.gob.pe/geoportal/services/MAPA_BASE/PERU_DEMPP/MapServer/WMSServer
+IGN;Instituto Geográfico Nacional;CULTURAL 500K;https://www.idep.gob.pe/geoportal/services/SERVICIOS_IGN/CULTURAL_500K/MapServer/WMSServer
+IGP;Instituto Geofísico Del Peru;CTS alertavolcan;https://ide.igp.gob.pe/geoserver/CTS_alertavolcan/ows
+IGP;Instituto Geofísico Del Peru;CTS sismohistorico;https://ide.igp.gob.pe/geoserver/CTS_sismohistorico/ows
+IGP;Instituto Geofísico Del Peru;CTS sismoinstrumental;https://ide.igp.gob.pe/geoserver/CTS_sismoinstrumental/ows
+IGP;Instituto Geofísico Del Peru;CTS ultimosismo;https://ide.igp.gob.pe/geoserver/CTS_ultimosismo/ows
+IGP;Instituto Geofísico Del Peru;CapacidadPortante;https://ide.igp.gob.pe/geoserver/CapacidadPortante/ows
+IGP;Instituto Geofísico Del Peru;Geodinamica;https://ide.igp.gob.pe/geoserver/Geodinamica/ows
+IGP;Instituto Geofísico Del Peru;Geologia;https://ide.igp.gob.pe/geoserver/Geologia/ows
+IGP;Instituto Geofísico Del Peru;Geomorfologia;https://ide.igp.gob.pe/geoserver/Geomorfologia/ows
+IGP;Instituto Geofísico Del Peru;PGA;https://ide.igp.gob.pe/geoserver/PGA/ows
+IGP;Instituto Geofísico Del Peru;SCAH NDVI;https://ide.igp.gob.pe/geoserver/SCAH_NDVI/ows
+IGP;Instituto Geofísico Del Peru;SCAHanomNDVI;https://ide.igp.gob.pe/geoserver/SCAHanomNDVI/ows
+IGP;Instituto Geofísico Del Peru;SacudimientoSuelo;https://ide.igp.gob.pe/geoserver/SacudimientoSuelo/ows
+IGP;Instituto Geofísico Del Peru;Suelos;https://ide.igp.gob.pe/geoserver/Suelos/ows
+IGP;Instituto Geofísico Del Peru;ZonificacionSismica;https://ide.igp.gob.pe/geoserver/ZonificacionSismica/ows
+IGP;Instituto Geofísico Del Peru;cahcc isotopicas;https://ide.igp.gob.pe/geoserver/cahcc_isotopicas/ows
+IGP;Instituto Geofísico Del Peru;sismos reportados;https://ide.igp.gob.pe/geoserver/sismos_reportados/ows
+IIAP;Instituto De Investigaciones De La Amazonia Peruana;publicaciones cientificas;https://geoservicios.iiap.gob.pe/geoserver/publicaciones_cientificas/ows
+INDECI;Instituto Nacional De Defensa Civil;SDE EMERGENCIAS SINPAD PCM;https://geosinpad.indeci.gob.pe/indeci/services/Emergencias/SDE_EMERGENCIAS_SINPAD_PCM/MapServer/WMSServer
+INEI;Instituto Nacional De Estadística E Informática;geoespacial.inei.gob.pe;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_departamento/wms
+INEI;Instituto Nacional De Estadística E Informática;geoespacial.inei.gob.pe;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_distrito/wms
+INEI;Instituto Nacional De Estadística E Informática;geoespacial.inei.gob.pe;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_manzana/wms
+INEI;Instituto Nacional De Estadística E Informática;geoespacial.inei.gob.pe;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_provincia/wms
+MIDAGRI;Ministerio De Desarrollo Agrario Y Riego;CODESLTERR;https://winlmprap09.midagri.gob.pe/winlmprap13/services/ogc/CODESLTERR/MapServer/WMSServer
+MIDAGRI;Ministerio De Desarrollo Agrario Y Riego;COPREDRUST;https://winlmprap09.midagri.gob.pe/winlmprap13/services/ogc/COPREDRUST/MapServer/WMSServer
+MIDAGRI;Ministerio De Desarrollo Agrario Y Riego;COTERRDEMAR;https://winlmprap09.midagri.gob.pe/winlmprap13/services/ogc/COTERRDEMAR/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;servicio bnb2023;https://serviciobosque.minam.gob.pe/geoserver/servicio_bnb2023/ows
+MINAM;Ministerio Del Ambiente;servicio perdida 2001 2023;https://serviciobosque.minam.gob.pe/geoserver/servicio_perdida_2001_2023/ows
+MINAM;Ministerio Del Ambiente;Catalogo Imagenes;https://geoservidorperu.minam.gob.pe/arcgis/services/Catalogo_Imagenes/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioVulnerabilidad;https://geoservidorperu.minam.gob.pe/arcgis/services/ServicioVulnerabilidad/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServiciosGeneticos Bioseguridad;https://geoservidorperu.minam.gob.pe/arcgis/services/ServiciosGeneticos_Bioseguridad/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioCFOI MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioCFOI_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioCoberturaVegetal MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioCoberturaVegetal_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioDegradacion MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioDegradacion_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioEcosistemas MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioEcosistemas_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioRHI MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioRHI_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioRRSS MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioRRSS_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;ServicioSitiosRAMSAR MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioSitiosRAMSAR_MINAM/MapServer/WMSServer
+MINAM;Ministerio Del Ambiente;Servicios ecosistémicos;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_ecosist%C3%A9micos/MapServer/WMSServer
+MINEM;Ministerio De Energía Y Minas;MapServer (MAPA POTENCIAL TECNICO Y PROYECTOS PRIORITARIOS);http://geoportal.minem.gob.pe/minem/services/ATLASHIDROL/MAPA_POTENCIAL_TECNICO_Y_PROYECTOS_PRIORITARIOS/MapServer/WMSServer
+MINEM;Ministerio De Energía Y Minas;MapServer (Eolica);https://geoportal.minem.gob.pe/minem/services/ATLASEOL/Eolica/MapServer/WMSServer
+MINEM;Ministerio De Energía Y Minas;MapServer (DGER VISOR);https://geoportal.minem.gob.pe/minem/services/WMS/DGER_VISOR/MapServer/WMSServer
+MININTER;Ministerio Del Interior;MapServer (lineabase);https://geomininter.mininter.gob.pe/arcgis/services/ogc/lineabase/MapServer/WMSServer
+MININTER;Ministerio Del Interior;MapServer (barrioseguro);https://seguridadciudadana.mininter.gob.pe/arcgis/services/servicios_ogc/barrioseguro/MapServer/WMSServer
+MTC;Ministerio De Transportes Y Comunicaciones;geoportal;https://swmapas.mtc.gob.pe:8443/geoserver/geoportal/ows
+MUNI ATE;Municipalidad Distrital De Ate - Vitarte;general;https://geo.muniate.gob.pe/geoserver/general/ows
+MUNI LA MOLINA;Municipalidad Distrital De La Molina;general;https://geo.munimolina.gob.pe/geoserver/general/ows
+MUNI MAGDALENA;Municipalidad Distrital De Magdalena Del Mar;Servicio Web de Mapas de la Municipalidad Distrital de Magdalena del Mar (sede principal);https://geo.munimagdalena.gob.pe/geoserver/sede_principal/ows
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Agricultura Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Agricultura_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Agricultura Pto);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Agricultura_Pto/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Alertas Reporta Residuos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Alertas_Reporta_Residuos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Area Concesion);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Area_Concesion/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Area Unidad Industrial);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Area_Unidad_Industrial/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Areas Degradadas RRSS Municipales);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Areas_Degradadas_RRSS_Municipales/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Areas Degradadas RRSS Municipales Invt);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Areas_Degradadas_RRSS_Municipales_Invt/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Areas Degradadas RRSS No Muni);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Areas_Degradadas_RRSS_No_Muni/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Areas Degradadas RRSS No Municipales Invt);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Areas_Degradadas_RRSS_No_Municipales_Invt/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Centrales Hidroelectricas Existentes);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Centrales_Hidroelectricas_Existentes/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Centrales Hidroelectricas Proyectadas);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Centrales_Hidroelectricas_Proyectadas/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Centrales Termoelectricas Existentes);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Centrales_Termoelectricas_Existentes/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Centrales Termoelectricas Proyectadas);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Centrales_Termoelectricas_Proyectadas/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Conflictos Socioambientales);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Conflictos_Socioambientales/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Conflictos Socioambientales Area Influencia);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Conflictos_Socioambientales_Area_Influencia/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Consultoras Ambientales Linea);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Consultoras_Ambientales_Linea/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Consultoras Ambientales Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Consultoras_Ambientales_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Denuncias Ambientales);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Denuncias_Ambientales/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Depositos Concentrados);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Depositos_Concentrados/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Depositos Relave);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Depositos_Relave/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Derechos Acuicolas Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Derechos_Acuicolas_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Derechos Acuicolas Pto);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Derechos_Acuicolas_Pto/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Derechos Mineros);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Derechos_Mineros/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Educacion Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Educacion_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Establecimientos Industriales Pesqueros);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Establecimientos_Industriales_Pesqueros/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Estaciones Calidad Aire);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Estaciones_Calidad_Aire/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Gasoducto Aguaytia Sur);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Gasoducto_Aguaytia_Sur/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Generacion Aislada Concesion);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Generacion_Aislada_Concesion/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Generacion Concesiones);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Generacion_Concesiones/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Infraestructura RRSS Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Infraestructura_RRSS_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Infraestructura RRSS Pto);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Infraestructura_RRSS_Pto/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Infraestructura Residuos Solidos Invt);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Infraestructura_Residuos_Solidos_Invt/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Limites Plantas Distribucion);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Limites_Plantas_Distribucion/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Lineas Transmision Existentes);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Lineas_Transmision_Existentes/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Lineas Transmision Proyectada);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Lineas_Transmision_Proyectada/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Lotes Gas Natural);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Lotes_Gas_Natural/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Lotes Hidrocarburos Liquidos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Lotes_Hidrocarburos_Liquidos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plan Manejo RRSS Municipales);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plan_Manejo_RRSS_Municipales/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plantas Almacenamiento GasN);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plantas_Almacenamiento_GasN/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plantas Almacenamiento Hidrocarburos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plantas_Almacenamiento_Hidrocarburos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plantas Envasadoras Hidrocarburos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plantas_Envasadoras_Hidrocarburos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plantas Industriales);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plantas_Industriales/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Plantas Procesamiento GasN);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Plantas_Procesamiento_GasN/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Recurso Energetico Renovable Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Recurso_Energetico_Renovable_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Recurso Energetico Renovable Pto);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Recurso_Energetico_Renovable_Pto/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Red Distribucion Calidda);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Red_Distribucion_Calidda/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Red Distribucion Contugas);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Red_Distribucion_Contugas/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Refinerias Hidrocarburos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Refinerias_Hidrocarburos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Sistema Ductos Hidrocarburos Liquidos);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Sistema_Ductos_Hidrocarburos_Liquidos/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Subestacion Distribucion);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Subestacion_Distribucion/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Subestacion Transmision Existente);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Subestacion_Transmision_Existente/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Unidades Menores Pol);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Unidades_Menores_Pol/MapServer/WMSServer
+OEFA;Organismo De Evaluación Y Fiscalización Ambiental;MapServer (Unidades Menores Pto);https://pifa.oefa.gob.pe/server_gis/services/Metadatos/Unidades_Menores_Pto/MapServer/WMSServer
+OFIS;Organismo De Focalización E Información Social;MapServer (pe ofis 013 cp cse);https://geoportal.ofis.gob.pe/server/services/IDE/pe_ofis_013_cp_cse/MapServer/WMSServer
+OFIS;Organismo De Focalización E Información Social;MapServer (pe ofis 016 grid);https://geoportal.ofis.gob.pe/server/services/IDE/pe_ofis_016_grid/MapServer/WMSServer
+OFIS;Organismo De Focalización E Información Social;MapServer (pe ofis 017 ule);https://geoportal.ofis.gob.pe/server/services/IDE/pe_ofis_017_ule/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019AlumbradoPublico);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019AlumbradoPublico/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019RedesBajaTension);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019RedesBajaTension/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019RedesDistribucionGN);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019RedesDistribucionGN/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019RedesMediaTension);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019RedesMediaTension/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019SubestacionDistribucionElectrica);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019SubestacionDistribucionElectrica/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019SuministrosElectricos);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019SuministrosElectricos/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019TuberiaConexionGN);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019TuberiaConexionGN/MapServer/WMSServer
+OSINERGMIN;Organismo Supervisor De La Inversión En Energía Y Minería;MapServer (PeruOsinergmin019ValvulasGasNatural);https://gisem.osinergmin.gob.pe/serverosih/services/OGC/PeruOsinergmin019ValvulasGasNatural/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Huanuco;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Huanuco/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Junin;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Junin/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Loreto;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Loreto/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Madre de Dios;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Madre_de_Dios/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Pasco;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Pasco/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx San Martin;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_San_Martin/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data Dipteryx Ucayali;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_Dipteryx_Ucayali/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Amazonas;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Amazonas/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Cajamarca;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Cajamarca/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Cusco;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Cusco/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Huanuco;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Huanuco/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Junin;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Junin/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros La Libertad;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_La_Libertad/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Lambayeque;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Lambayeque/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Loreto;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Loreto/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Madre de Dios;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Madre_de_Dios/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Pasco;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Pasco/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Piura;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Piura/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros San Martin;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_San_Martin/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Tumbes;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Tumbes/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;pe osinfor 007 data semilleros Ucayali;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/pe_osinfor_007_data_semilleros_Ucayali/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;peru osinfor 007 concesiones forestales estado;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/peru_osinfor_007_concesiones_forestales_estado/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;peru osinfor 007 concesiones forestales modalidad;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/peru_osinfor_007_concesiones_forestales_modalidad/MapServer/WMSServer
+OSINFOR;Organismo De Supervisión De Los Recursos Forestales Y De Fauna Silvestre;peru osinfor 007 supervision;https://sisfor.osinfor.gob.pe/osinfor/services/GEOPERU/peru_osinfor_007_supervision/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPAB;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPAB/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPAB AR;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPAB_AR/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPACOP CAMPOVERDE;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPACOP_CAMPOVERDE/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPAHUARAL;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPAHUARAL/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR1;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR1/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR2;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR2/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR3;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR3/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR4;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR4/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR5;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR5/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN PICOTA SECTOR6;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_PICOTA_SECTOR6/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPASANMARTIN TOCACHE;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPASANMARTIN_TOCACHE/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMAPAVIGS;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMAPAVIGS/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EMUSAP;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EMUSAP/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSBARRANCA;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSBARRANCA/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSMARANON JAEN;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSMARANON_JAEN/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSMARANON SAN IGNACIO;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSMARANON_SAN_IGNACIO/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSMOYOBAMBA;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSMOYOBAMBA/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSSMU;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSSMU/MapServer/WMSServer
+OTASS;Organismo Técnico De La Administración De Los Servicios De Saneamiento;ORTOFOTO EPSSMU AR;https://sig.otass.gob.pe/server/services/IMAGENES/ORTOFOTO_EPSSMU_AR/MapServer/WMSServer
+SANIPES;Autoridad Nacional De Sanidad E Inocuidad En Pesca Y Acuicultura;general;https://geoserver.sanipes.gob.pe/geoserver/general/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 08;https://idesep.senamhi.gob.pe/geoserver/g_06_08/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 01;https://idesep.senamhi.gob.pe:443/geoserver/g_01_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 02;https://idesep.senamhi.gob.pe:443/geoserver/g_01_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 03;https://idesep.senamhi.gob.pe:443/geoserver/g_01_03/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 04;https://idesep.senamhi.gob.pe:443/geoserver/g_01_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 05;https://idesep.senamhi.gob.pe:443/geoserver/g_01_05/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 06;https://idesep.senamhi.gob.pe:443/geoserver/g_01_06/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 07;https://idesep.senamhi.gob.pe:443/geoserver/g_01_07/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 97;https://idesep.senamhi.gob.pe:443/geoserver/g_01_97/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 98;https://idesep.senamhi.gob.pe:443/geoserver/g_01_98/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 01 99;https://idesep.senamhi.gob.pe:443/geoserver/g_01_99/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 02 01;https://idesep.senamhi.gob.pe:443/geoserver/g_02_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 02 02;https://idesep.senamhi.gob.pe:443/geoserver/g_02_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 02 04;https://idesep.senamhi.gob.pe:443/geoserver/g_02_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 02 05;https://idesep.senamhi.gob.pe:443/geoserver/g_02_05/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 02 06;https://idesep.senamhi.gob.pe:443/geoserver/g_02_06/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 03 02;https://idesep.senamhi.gob.pe:443/geoserver/g_03_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 03 04;https://idesep.senamhi.gob.pe:443/geoserver/g_03_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 03 05;https://idesep.senamhi.gob.pe:443/geoserver/g_03_05/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 04 02;https://idesep.senamhi.gob.pe:443/geoserver/g_04_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 04 04;https://idesep.senamhi.gob.pe:443/geoserver/g_04_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 04 05;https://idesep.senamhi.gob.pe:443/geoserver/g_04_05/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 04 06;https://idesep.senamhi.gob.pe:443/geoserver/g_04_06/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 04 07;https://idesep.senamhi.gob.pe:443/geoserver/g_04_07/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 01;https://idesep.senamhi.gob.pe:443/geoserver/g_05_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 02;https://idesep.senamhi.gob.pe:443/geoserver/g_05_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 03;https://idesep.senamhi.gob.pe:443/geoserver/g_05_03/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 04;https://idesep.senamhi.gob.pe:443/geoserver/g_05_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 06;https://idesep.senamhi.gob.pe:443/geoserver/g_05_06/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 92;https://idesep.senamhi.gob.pe:443/geoserver/g_05_92/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 93;https://idesep.senamhi.gob.pe:443/geoserver/g_05_93/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 94;https://idesep.senamhi.gob.pe:443/geoserver/g_05_94/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 95;https://idesep.senamhi.gob.pe:443/geoserver/g_05_95/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 96;https://idesep.senamhi.gob.pe:443/geoserver/g_05_96/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 97;https://idesep.senamhi.gob.pe:443/geoserver/g_05_97/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 98;https://idesep.senamhi.gob.pe:443/geoserver/g_05_98/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 05 99;https://idesep.senamhi.gob.pe:443/geoserver/g_05_99/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 01;https://idesep.senamhi.gob.pe:443/geoserver/g_06_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 07;https://idesep.senamhi.gob.pe:443/geoserver/g_06_07/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 08;https://idesep.senamhi.gob.pe:443/geoserver/g_06_08/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 09;https://idesep.senamhi.gob.pe:443/geoserver/g_06_09/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 10;https://idesep.senamhi.gob.pe:443/geoserver/g_06_10/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 13;https://idesep.senamhi.gob.pe:443/geoserver/g_06_13/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 14;https://idesep.senamhi.gob.pe:443/geoserver/g_06_14/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 06 15;https://idesep.senamhi.gob.pe:443/geoserver/g_06_15/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 08 01;https://idesep.senamhi.gob.pe:443/geoserver/g_08_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 08 03;https://idesep.senamhi.gob.pe:443/geoserver/g_08_03/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 08 04;https://idesep.senamhi.gob.pe:443/geoserver/g_08_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 09 02;https://idesep.senamhi.gob.pe:443/geoserver/g_09_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 09 03;https://idesep.senamhi.gob.pe:443/geoserver/g_09_03/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 01;https://idesep.senamhi.gob.pe:443/geoserver/g_11_01/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 02;https://idesep.senamhi.gob.pe:443/geoserver/g_11_02/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 03;https://idesep.senamhi.gob.pe:443/geoserver/g_11_03/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 04;https://idesep.senamhi.gob.pe:443/geoserver/g_11_04/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 05;https://idesep.senamhi.gob.pe:443/geoserver/g_11_05/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 06;https://idesep.senamhi.gob.pe:443/geoserver/g_11_06/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 07;https://idesep.senamhi.gob.pe:443/geoserver/g_11_07/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 08;https://idesep.senamhi.gob.pe:443/geoserver/g_11_08/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 11 10;https://idesep.senamhi.gob.pe:443/geoserver/g_11_10/ows
+SENAMHI;Servicio Nacional De Meteorología E Hidrología;g 99 01;https://idesep.senamhi.gob.pe:443/geoserver/g_99_01/ows
+SERFOR;Servicio Nacional Forestal Y De Fauna Silvestre;MapServer (Inventario Forestal);https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Inventario_Forestal/MapServer/WMSServer
+SERFOR;Servicio Nacional Forestal Y De Fauna Silvestre;MapServer (Modalidad Acceso);https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Modalidad_Acceso/MapServer/WMSServer
+SERFOR;Servicio Nacional Forestal Y De Fauna Silvestre;MapServer (Ordenamiento Forestal);https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Ordenamiento_Forestal/MapServer/WMSServer
+SERFOR;Servicio Nacional Forestal Y De Fauna Silvestre;MapServer (Unidad Monitoreo Satelital);https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Unidad_Monitoreo_Satelital/MapServer/WMSServer
+SERFOR;Servicio Nacional Forestal Y De Fauna Silvestre;MapServer (Zonificacion Forestal);https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Zonificacion_Forestal/MapServer/WMSServer
+SERNANP;Servicio Nacional De Áreas Naturales Protegidas Por El Estado;peru sernanp 0213;https://geoservicios.sernanp.gob.pe/arcgis/services/gestion_de_anp/peru_sernanp_0213/MapServer/WMSServer
+SERNANP;Servicio Nacional De Áreas Naturales Protegidas Por El Estado;peru sernanp 0214;https://geoservicios.sernanp.gob.pe/arcgis/services/gestion_de_anp/peru_sernanp_0214/MapServer/WMSServer
+SERNANP;Servicio Nacional De Áreas Naturales Protegidas Por El Estado;peru sernanp 0102;https://geoservicios.sernanp.gob.pe/arcgis/services/servicios_ogc/peru_sernanp_0102/MapServer/WMSServer
+SUNARP;Superintendencia Nacional De Los Registros Públicos;MapServer (pe sunarp 003 or registrales);https://geoperu.sunarp.gob.pe/arcgis/services/OGC/pe_sunarp_003_or_registrales/MapServer/WMSServer
+SUNARP;Superintendencia Nacional De Los Registros Públicos;MapServer (pe sunarp 003 zr registrales);https://geoperu.sunarp.gob.pe/arcgis/services/OGC/pe_sunarp_003_zr_registrales/MapServer/WMSServer
+SUNARP;Superintendencia Nacional De Los Registros Públicos;MapServer (pe sunarp 013 or registrales);https://geoperu.sunarp.gob.pe/arcgis/services/OGC/pe_sunarp_013_or_registrales/MapServer/WMSServer

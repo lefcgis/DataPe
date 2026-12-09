@@ -1,0 +1,20 @@
+id;grupo;etiqueta;entidad;servicio;capa;color
+departamentos;limites;Departamentos;INEI;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_departamento/wfs;Interoperabilidad:ig_departamento;#8C2F39
+provincias;limites;Provincias;INEI;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_provincia/wfs;Interoperabilidad:ig_provincia;#B23A48
+distritos;limites;Distritos;INEI;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_distrito/wfs;Interoperabilidad:ig_distrito;#E0777D
+centros-poblados;limites;Centros poblados;INEI;https://geoespacial.inei.gob.pe/Interoperabilidad/ig_centropoblado/wfs;Interoperabilidad:ig_centropoblado;#3D405B
+capitales-provinciales;limites;Capitales provinciales;IGN;https://www.idep.gob.pe/geoportal/services/DATOS_GEOESPACIALES/CENTROS_POBLADOS/MapServer/WFSServer;CENTROS_POBLADOS:Capital_Provincial;#1D3557
+anp;naturaleza;Áreas naturales protegidas;SERNANP;https://geoservicios.sernanp.gob.pe/arcgis/services/servicios_ogc/peru_sernanp_0102/MapServer/WFSServer;peru_sernanp_0102:ANPAdministracionNacionalDefinitivas;#2D6A4F
+amortiguamiento;naturaleza;Zonas de amortiguamiento;SERNANP;https://geoservicios.sernanp.gob.pe/arcgis/services/servicios_ogc/peru_sernanp_0214/MapServer/WFSServer;peru_sernanp_0214:ZonasAmortiguamientoANP;#95D5B2
+humedales-ramsar;naturaleza;Humedales Ramsar;MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/ServicioTematicoPIRRGGB/MapServer/WFSServer;ServicioTematicoPIRRGGB:Humedales_RAMSAR;#219EBC
+ecosistemas;naturaleza;Ecosistemas;MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/Servicios_GeoPERU/ServicioEcosistemas_MINAM/MapServer/WFSServer;Servicios_GeoPERU_ServicioEcosistemas_MINAM:Ecosistemas;#74C69D
+ecosistemas-fragiles;naturaleza;Ecosistemas frágiles;SERFOR;https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Inventario_Forestal/MapServer/WFSServer;Servicios_OGC_Inventario_Forestal:Ecosistemas_Fragiles;#E9C46A
+comunidades-nativas;naturaleza;Comunidades nativas;MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/ServicioTematicoPIRRGGB/MapServer/WFSServer;ServicioTematicoPIRRGGB:Comunidades_Nativas;#BC6C25
+vias-nacionales;conectividad;Red vial nacional;MTC;https://swmapas.mtc.gob.pe:8443/geoserver/geoportal/pe_mtc_018_red_vial_nacional_dic24/wfs;geoportal:pe_mtc_018_red_vial_nacional_dic24;#D62828
+vias-departamentales;conectividad;Red vial departamental;MTC;https://swmapas.mtc.gob.pe:8443/geoserver/geoportal/pe_mtc_018_red_vial_departamental_jul24/wfs;geoportal:pe_mtc_018_red_vial_departamental_jul24;#F77F00
+vias-vecinales;conectividad;Red vial vecinal;MTC;https://swmapas.mtc.gob.pe:8443/geoserver/geoportal/pe_mtc_018_red_vial_vecinal_dic23/wfs;geoportal:pe_mtc_018_red_vial_vecinal_dic23;#FCBF49
+sismos-historicos;riesgos;Sismos históricos;IGP;https://ide.igp.gob.pe/geoserver/CTS_sismohistorico/catalogo_historico/wfs;CTS_sismohistorico:catalogo_historico;#6A040F
+sismos-instrumentales;riesgos;Sismos instrumentales;IGP;https://ide.igp.gob.pe/geoserver/CTS_sismoinstrumental/catalogo_instrumental/wfs;CTS_sismoinstrumental:catalogo_instrumental;#9D0208
+peligros-geologicos;riesgos;Peligros geológicos;INGEMMET;https://geoservidorperu.minam.gob.pe/arcgis/services/ServicioVulnerabilidad/MapServer/WFSServer;ServicioVulnerabilidad:Peligros_geologicos__INGEMMET_;#E85D04
+concesiones-mineras;recursos;Concesiones mineras;MINAM;https://geoservidorperu.minam.gob.pe/arcgis/services/ServicioTematicoPIRRGGB/MapServer/WFSServer;ServicioTematicoPIRRGGB:Concesiones_Mineras;#7F5539
+concesiones-forestales;recursos;Concesiones forestales;SERFOR;https://geo.serfor.gob.pe/geoservicios/services/Servicios_OGC/Modalidad_Acceso/MapServer/WFSServer;Servicios_OGC_Modalidad_Acceso:Concesiones_Forestales;#606C38

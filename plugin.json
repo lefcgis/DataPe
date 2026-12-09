@@ -1,0 +1,397 @@
+{
+  "id": "datape",
+  "name": "DataPe",
+  "version": "0.1.0",
+  "description": "Datos geoespaciales públicos del Perú para tu zona de estudio, desde la GeoIDEP: límites del INEI, áreas protegidas (SERNANP), ecosistemas (MINAM, SERFOR), red vial (MTC), sismos (IGP), peligros geológicos (INGEMMET) y concesiones, recortados por tu zona; más los servidores WMS de 28 entidades.",
+  "author": "Luis Ferrer (lefcgis)",
+  "homepage": "https://github.com/lefcgis/DataPe",
+  "license": "MIT",
+  "entry": "plugin.wasm",
+  "abi": 1,
+  "minRustgisVersion": "0.10.0",
+  "permissions": [
+    "edit",
+    "network"
+  ],
+  "commands": [
+    {
+      "id": "panel-estado",
+      "label": "Estado del\npanel",
+      "help": "Actualiza el panel DataPe.",
+      "icon": "reload",
+      "params": "{}"
+    },
+    {
+      "id": "zona-departamento",
+      "label": "Zona:\ndepartamento",
+      "icon": "graticule",
+      "help": "Usa un departamento (límite del INEI) como zona de estudio. Elígelo en la pestaña Zona del panel.",
+      "params": "{\"departamento\"?: nombre (\"Cusco\") o código del INEI (\"08\")}"
+    },
+    {
+      "id": "zona-recuadro",
+      "label": "Zona:\nrecuadro",
+      "icon": "g_rect",
+      "help": "Usa como zona de estudio el recuadro que dibujes en el mapa (botón «Dibujar un recuadro» del panel).",
+      "params": "{\"recuadro\"?: {\"bbox\": [oeste, sur, este, norte]}}"
+    },
+    {
+      "id": "zona-seleccion",
+      "label": "Zona:\nselección",
+      "icon": "select_attr",
+      "help": "Usa como zona de estudio los polígonos seleccionados de la capa activa (por ejemplo, un distrito).",
+      "params": "{}"
+    },
+    {
+      "id": "zona-quitar",
+      "label": "Quitar\nzona",
+      "icon": "erase",
+      "help": "Quita la zona de estudio del mapa.",
+      "params": "{}"
+    },
+    {
+      "id": "tema",
+      "label": "Traer\ntema",
+      "icon": "add_data",
+      "help": "Trae el tema elegido en el árbol del panel, recortado por tu zona de estudio.",
+      "params": "{\"tema\"?: id del tema (\"anp\")}"
+    },
+    {
+      "id": "servidores",
+      "label": "Guardar\nservidores",
+      "icon": "connection",
+      "help": "Guarda en Data Sources los servidores WMS de la entidad elegida (catálogo de GeoIDEP).",
+      "params": "{\"entidad\"?: sigla (\"INEI\", \"SENAMHI\", \"IGN\"…)}"
+    },
+    {
+      "id": "acerca",
+      "label": "Acerca de\nDataPe",
+      "icon": "help",
+      "help": "Quién hizo DataPe, de dónde vienen los datos y sus licencias.",
+      "params": "{}"
+    },
+    {
+      "id": "t-departamentos",
+      "label": "Departamentos",
+      "help": "Departamentos (INEI), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-provincias",
+      "label": "Provincias",
+      "help": "Provincias (INEI), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-distritos",
+      "label": "Distritos",
+      "help": "Distritos (INEI), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-centros-poblados",
+      "label": "Centros poblados",
+      "help": "Centros poblados (INEI), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "point_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-capitales-provinciales",
+      "label": "Capitales provinciales",
+      "help": "Capitales provinciales (IGN), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "point_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-anp",
+      "label": "Áreas naturales protegidas",
+      "help": "Áreas naturales protegidas (SERNANP), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-amortiguamiento",
+      "label": "Zonas de amortiguamiento",
+      "help": "Zonas de amortiguamiento (SERNANP), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "buffer",
+      "params": "{}"
+    },
+    {
+      "id": "t-humedales-ramsar",
+      "label": "Humedales Ramsar",
+      "help": "Humedales Ramsar (MINAM), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-ecosistemas",
+      "label": "Ecosistemas",
+      "help": "Ecosistemas (MINAM), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "classify",
+      "params": "{}"
+    },
+    {
+      "id": "t-ecosistemas-fragiles",
+      "label": "Ecosistemas frágiles",
+      "help": "Ecosistemas frágiles (SERFOR), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-comunidades-nativas",
+      "label": "Comunidades nativas",
+      "help": "Comunidades nativas (MINAM), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "polygon_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-vias-nacionales",
+      "label": "Red vial nacional",
+      "help": "Red vial nacional (MTC), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "line_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-vias-departamentales",
+      "label": "Red vial departamental",
+      "help": "Red vial departamental (MTC), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "line_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-vias-vecinales",
+      "label": "Red vial vecinal",
+      "help": "Red vial vecinal (MTC), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "line_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-sismos-historicos",
+      "label": "Sismos históricos",
+      "help": "Sismos históricos (IGP), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "point_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-sismos-instrumentales",
+      "label": "Sismos instrumentales",
+      "help": "Sismos instrumentales (IGP), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "point_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-peligros-geologicos",
+      "label": "Peligros geológicos",
+      "help": "Peligros geológicos (INGEMMET), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "point_layer",
+      "params": "{}"
+    },
+    {
+      "id": "t-concesiones-mineras",
+      "label": "Concesiones mineras",
+      "help": "Concesiones mineras (MINAM), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "measure_area",
+      "params": "{}"
+    },
+    {
+      "id": "t-concesiones-forestales",
+      "label": "Concesiones forestales",
+      "help": "Concesiones forestales (SERFOR), por WFS desde la GeoIDEP, recortado por tu zona de estudio.",
+      "icon": "measure_area",
+      "params": "{}"
+    }
+  ],
+  "panel": {
+    "title": "DataPe",
+    "icon": "logo",
+    "help": "Tu zona de estudio, los temas de la GeoIDEP y sus servidores.",
+    "state": "panel-estado",
+    "items": [
+      {
+        "kind": "text",
+        "id": "saludo",
+        "label": "DataPe"
+      },
+      {
+        "kind": "tabs",
+        "id": "seccion",
+        "command": "panel-estado",
+        "default": "zona",
+        "options": [
+          {
+            "id": "zona",
+            "label": "Zona"
+          },
+          {
+            "id": "temas",
+            "label": "Temas"
+          },
+          {
+            "id": "geoidep",
+            "label": "GeoIDEP"
+          },
+          {
+            "id": "acerca",
+            "label": "Acerca"
+          }
+        ]
+      },
+      {
+        "kind": "text",
+        "id": "zona-texto",
+        "label": "Tu zona de estudio"
+      },
+      {
+        "kind": "choice",
+        "id": "departamento",
+        "label": "Departamento",
+        "command": "zona-departamento",
+        "help": "Elige un departamento: su límite oficial (INEI) será tu zona."
+      },
+      {
+        "kind": "pick",
+        "id": "recuadro",
+        "label": "Dibujar un recuadro",
+        "shape": "box",
+        "command": "zona-recuadro"
+      },
+      {
+        "kind": "button",
+        "command": "zona-seleccion",
+        "label": "Usar mi selección"
+      },
+      {
+        "kind": "button",
+        "command": "zona-quitar"
+      },
+      {
+        "kind": "tree",
+        "id": "temas",
+        "label": "Temas de la GeoIDEP",
+        "search": true,
+        "command": "tema"
+      },
+      {
+        "kind": "text",
+        "id": "tema-texto",
+        "label": "Último tema"
+      },
+      {
+        "kind": "choice",
+        "id": "entidad",
+        "label": "Entidad"
+      },
+      {
+        "kind": "button",
+        "command": "servidores"
+      },
+      {
+        "kind": "text",
+        "id": "geoidep-texto",
+        "label": "Servidores WMS"
+      },
+      {
+        "kind": "text",
+        "id": "acerca",
+        "label": "Acerca de DataPe"
+      }
+    ]
+  },
+  "tab": {
+    "label": "DataPe",
+    "groups": [
+      {
+        "label": "Mi zona",
+        "items": [
+          "panel",
+          "zona-seleccion",
+          "zona-quitar"
+        ]
+      },
+      {
+        "label": "Límites",
+        "items": [
+          {
+            "menu": "Límites",
+            "icon": "graticule",
+            "items": [
+              "t-departamentos",
+              "t-provincias",
+              "t-distritos",
+              "t-centros-poblados",
+              "t-capitales-provinciales"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Naturaleza",
+        "items": [
+          {
+            "menu": "Naturaleza",
+            "icon": "drawing",
+            "items": [
+              "t-anp",
+              "t-amortiguamiento",
+              "t-humedales-ramsar",
+              "t-ecosistemas",
+              "t-ecosistemas-fragiles",
+              "t-comunidades-nativas"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Conectividad",
+        "items": [
+          {
+            "menu": "Conectividad",
+            "icon": "directions",
+            "items": [
+              "t-vias-nacionales",
+              "t-vias-departamentales",
+              "t-vias-vecinales"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Riesgos",
+        "items": [
+          {
+            "menu": "Riesgos",
+            "icon": "observation",
+            "items": [
+              "t-sismos-historicos",
+              "t-sismos-instrumentales",
+              "t-peligros-geologicos"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "Recursos",
+        "items": [
+          {
+            "menu": "Recursos",
+            "icon": "cube",
+            "items": [
+              "t-concesiones-mineras",
+              "t-concesiones-forestales"
+            ]
+          }
+        ]
+      },
+      {
+        "label": "GeoIDEP",
+        "items": [
+          "servidores",
+          "acerca"
+        ]
+      }
+    ]
+  }
+}
