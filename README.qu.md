@@ -6,6 +6,8 @@
 > rimaq runa kay t'ikrayta qhawarinchu. Pantasqata tarispaykiqa, ama hina kaspa, willaykuwayku
 > ([issue](https://github.com/lefcgis/DataPe/issues) nisqapi).
 >
+> Qhawarinapaq raphi (*hoja de revisión*): [docs/revision-quechua.md](docs/revision-quechua.md).
+>
 > *Aviso: esta página está en quechua sureño (Cusco-Collao) y todavía no la ha revisado un hablante nativo.
 > Los términos técnicos se dejan en castellano o inglés cuando no tienen una forma asentada en quechua.*
 

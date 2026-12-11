@@ -48,6 +48,8 @@ python3 scripts/generar_manifiesto.py     # plugin.json desde datos/temas.csv
   traducido); `generar_manifiesto.py` las copia a `plugin.json`.
 - **Quechua**: solo esta página ([README.qu.md](README.qu.md)). RustGIS no trae el quechua entre los idiomas de su
   interfaz, así que el plugin no puede mostrarse en quechua.
+  **Falta que la revise un hablante nativo**: la hoja [docs/revision-quechua.md](docs/revision-quechua.md)
+  pone cada frase junto a su sentido en castellano, para revisarla sin saber de mapas ni de programación.
 
 Para sumar otro idioma de RustGIS, copia `datos/i18n/pt.json` con el código del idioma (por ejemplo `fr.json`),
 traduce los valores y corre `./scripts/empaquetar.sh`. Los nombres de las capas en el mapa quedan en español.
