@@ -1,5 +1,7 @@
 # DataPe
 
+**Español** · [Português](README.pt.md) · [Runasimi (quechua)](README.qu.md)
+
 Plugin de [RustGIS](https://github.com/opengeos/RustGIS) que trae **datos geoespaciales públicos del Perú**
 a tu zona de estudio, desde los servicios que las entidades registran en la
 [GeoIDEP](https://www.geoidep.gob.pe/catalogo-nacional-de-servicios-web).
@@ -37,6 +39,18 @@ python3 scripts/generar_manifiesto.py     # plugin.json desde datos/temas.csv
 
 - `datos/temas.csv`: los temas (servicio WFS, capa, color). Tras cambiarlo, corre `generar_manifiesto.py`.
 - `datos/servidores.csv`: generado; no editar a mano.
+
+## Idiomas
+
+- **Español**: el idioma en que está escrito el plugin.
+- **Portugués**: el plugin completo (cinta, panel, ayudas y mensajes). Se activa solo cuando RustGIS está en
+  portugués (*Settings › Language*). Las traducciones están en `datos/i18n/pt.json` (texto en español → texto
+  traducido); `generar_manifiesto.py` las copia a `plugin.json`.
+- **Quechua**: solo esta página ([README.qu.md](README.qu.md)). RustGIS no trae el quechua entre los idiomas de su
+  interfaz, así que el plugin no puede mostrarse en quechua.
+
+Para sumar otro idioma de RustGIS, copia `datos/i18n/pt.json` con el código del idioma (por ejemplo `fr.json`),
+traduce los valores y corre `./scripts/empaquetar.sh`. Los nombres de las capas en el mapa quedan en español.
 
 ## Créditos y licencias
 

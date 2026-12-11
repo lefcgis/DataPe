@@ -1,6 +1,6 @@
 # DataPe — plugin de RustGIS con datos de la GeoIDEP (Perú)
 
-Repo destino: https://github.com/lefcgis/DataPe (aún no creado). Autor: Luis Ferrer (lefcgis).
+Repo: https://github.com/lefcgis/DataPe. Autor: Luis Ferrer (lefcgis).
 Explicaciones al usuario "nivel pollito" y en español.
 
 ## Decisiones (por qué es así)
@@ -33,3 +33,12 @@ Explicaciones al usuario "nivel pollito" y en español.
   Instalada copiando `dist/datape-0.1.0.rgplugin` a `~/.local/share/rustgis/plugins/` (RustGIS carga
   al arrancar todo `.rgplugin` de esa carpeta). Probada a mano en la app: zona por departamento y
   temas funcionan.
+- **2026-12-11** — v0.2.0 (commit local, sin subir): traducción. **Portugués** completo por la tabla
+  `i18n` del manifiesto (`datos/i18n/pt.json`, 118 textos → `generar_manifiesto.py`) y, para los
+  mensajes que el plugin arma al correr, `src/idioma.rs` con `req.lang`; todos los textos pasaron a
+  plantillas con `{llaves}` en `src/textos.rs`. **Quechua** (sureño, Cusco-Collao): solo
+  `README.qu.md`, porque RustGIS no tiene quechua entre los idiomas de su interfaz; lo escribió
+  Claude y **falta que lo revise un hablante nativo**. `README.pt.md` también. 10 pruebas OK, clippy
+  wasm limpio. No probado dentro de RustGIS en portugués. Los nombres de capa siguen en español
+  (son la identidad de la capa). `rustfmt.toml` añadido (140 columnas, como RustGIS).
+

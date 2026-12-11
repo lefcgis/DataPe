@@ -2,7 +2,12 @@
 
 Uso (desde la carpeta del plugin):  python3 scripts/generar_manifiesto.py
 
-Correrlo cada vez que cambie datos/temas.csv o la versión en Cargo.toml.
+Correrlo cada vez que cambie datos/temas.csv, una traducción de datos/i18n/ o la versión en Cargo.toml.
+
+Las traducciones: datos/i18n/<idioma>.json (texto en español → texto traducido) pasan a la tabla
+`i18n` del manifiesto. RustGIS traduce con ella lo que el manifiesto dice (botones, ayudas, panel)
+y el plugin, los mensajes que arma al correr (src/idioma.rs). Los idiomas de la interfaz de RustGIS
+son: de, es, fr, it, nl, pt, ru, tr, az, id, vi, fa, zh, zh-tw, ja, ko, ka (docs/plugins.md).
 """
 
 from __future__ import annotations
@@ -33,6 +38,33 @@ ICONO = {
     "sismos-historicos": "point_layer", "sismos-instrumentales": "point_layer", "peligros-geologicos": "point_layer",
     "concesiones-mineras": "measure_area", "concesiones-forestales": "measure_area",
 }
+
+
+def textos_del_manifiesto(m: dict) -> list[str]:
+    """Lo que RustGIS traduce del manifiesto: nombre, descripción, etiquetas y ayudas."""
+    v = [m["name"], m["description"], m["panel"]["title"], m["panel"]["help"], m["tab"]["label"]]
+    for c in m["commands"]:
+        v += [c["label"], c["help"]]
+    for i in m["panel"]["items"]:
+        v += [i.get("label"), i.get("help")] + [o["label"] for o in i.get("options", [])]
+    for g in m["tab"]["groups"]:
+        v.append(g["label"])
+        v += [i["menu"] for i in g["items"] if isinstance(i, dict)]
+    return sorted({t for t in v if t})
+
+
+def traducciones(m: dict) -> dict:
+    """La tabla `i18n`: cada datos/i18n/<idioma>.json. Falla si a uno le falta un texto del manifiesto."""
+    # Nombres propios y siglas: se dejan igual en todos los idiomas.
+    propios = {"DataPe", "GeoIDEP"}
+    i18n = {}
+    for f in sorted((RAIZ / "datos" / "i18n").glob("*.json")):
+        tabla = json.loads(f.read_text(encoding="utf-8"))
+        faltan = [t for t in textos_del_manifiesto(m) if t not in tabla and t not in propios]
+        if faltan:
+            raise SystemExit(f"{f.name}: faltan {len(faltan)} textos del manifiesto:\n  " + "\n  ".join(repr(t) for t in faltan))
+        i18n[f.stem] = tabla
+    return i18n
 
 
 def main() -> None:
@@ -131,8 +163,10 @@ def main() -> None:
         "panel": panel,
         "tab": {"label": "DataPe", "groups": grupos_cinta},
     }
+    manifiesto["i18n"] = traducciones(manifiesto)
     (RAIZ / "plugin.json").write_text(json.dumps(manifiesto, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"plugin.json: versión {VERSION}, {len(comandos)} comandos, {len(temas)} temas")
+    idiomas = ", ".join(f"{k} ({len(v)} textos)" for k, v in manifiesto["i18n"].items()) or "ninguna"
+    print(f"plugin.json: versión {VERSION}, {len(comandos)} comandos, {len(temas)} temas; traducciones: {idiomas}")
 
 
 if __name__ == "__main__":

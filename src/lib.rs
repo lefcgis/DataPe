@@ -13,6 +13,7 @@
 //! `cargo test`.
 
 pub mod catalogo;
+pub mod idioma;
 pub mod panel;
 pub mod servidores;
 pub mod textos;

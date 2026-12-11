@@ -54,11 +54,9 @@ pub fn simple(s: &str) -> String {
 pub fn departamento(texto: &str) -> Result<(&'static str, &'static str), String> {
     let t = simple(texto);
     let codigo = if t.len() == 1 && t.chars().all(|c| c.is_ascii_digit()) { format!("0{t}") } else { t.clone() };
-    DEPARTAMENTOS
-        .iter()
-        .find(|(c, n)| *c == codigo || simple(n) == t)
-        .copied()
-        .ok_or_else(|| format!("'{}' no es un departamento del Perú (usa el nombre, como Cusco, o el código del INEI, como 08)", texto.trim()))
+    DEPARTAMENTOS.iter().find(|(c, n)| *c == codigo || simple(n) == t).copied().ok_or_else(|| {
+        format!("'{}' no es un departamento del Perú (usa el nombre, como Cusco, o el código del INEI, como 08)", texto.trim())
+    })
 }
 
 /// El pedido GeoJSON del polígono de un departamento, filtrado por su código.
@@ -75,12 +73,14 @@ pub fn url_departamento(ccdd: &str) -> String {
 pub fn recuadro(v: &Value) -> Result<[f64; 4], String> {
     let b = v.get("bbox").unwrap_or(v);
     let n: Vec<f64> = b.as_array().map(|a| a.iter().filter_map(Value::as_f64).collect()).unwrap_or_default();
-    let [o, s, e, no] = n[..] else { return Err("el recuadro no vino con sus cuatro bordes".into()) };
+    let [o, s, e, no] = n[..] else {
+        return Err(crate::textos::RECUADRO_SIN_BORDES.into());
+    };
     if !(-180.0..=180.0).contains(&o) || !(-180.0..=180.0).contains(&e) || !(-90.0..=90.0).contains(&s) || !(-90.0..=90.0).contains(&no) {
-        return Err("el recuadro está fuera del mundo".into());
+        return Err(crate::textos::RECUADRO_FUERA.into());
     }
     if o >= e || s >= no {
-        return Err("el recuadro no tiene área (o cruza el antimeridiano): dibújalo de nuevo".into());
+        return Err(crate::textos::RECUADRO_SIN_AREA.into());
     }
     Ok([o, s, e, no])
 }

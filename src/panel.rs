@@ -48,8 +48,12 @@ mod tests {
                 assert!(ids.iter().any(|i| i == e), "falta {e} en plugin.json");
             }
         }
-        let opciones: Vec<&str> =
-            items.iter().find(|i| i["id"] == "seccion").unwrap()["options"].as_array().unwrap().iter().map(|o| o["id"].as_str().unwrap()).collect();
+        let opciones: Vec<&str> = items.iter().find(|i| i["id"] == "seccion").unwrap()["options"]
+            .as_array()
+            .unwrap()
+            .iter()
+            .map(|o| o["id"].as_str().unwrap())
+            .collect();
         assert_eq!(opciones, SECCIONES.iter().map(|s| s.0).collect::<Vec<_>>());
     }
 }
