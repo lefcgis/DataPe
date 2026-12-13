@@ -44,4 +44,7 @@ Explicaciones al usuario "nivel pollito" y en español.
 - **2026-12-11** — Quechua: el usuario eligió dejar solo el README y conseguir revisión de un hablante.
   Hoja `docs/revision-quechua.md` (45 frases con su sentido en castellano; ★ = términos compuestos).
   No añadir quechua al plugin ni proponerlo a RustGIS (5.554 textos por idioma) sin hablantes nativos.
+- **2026-12-11** — **Release v0.2.0 publicado** (https://github.com/lefcgis/DataPe/releases/tag/v0.2.0),
+  `datape-0.2.0.rgplugin` sha256 04c75d30…; el usuario probó el portugués en RustGIS. Pendiente:
+  actualizar el registro oficial (opengeos/rustgis-plugins sigue en 0.1.0) y la revisión del quechua.
 
